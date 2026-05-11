@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SAZICOR — Software, infrastructure, and the elegant in-between.</title>
+<meta name="description" content="SAZICOR designs, builds, and hosts dependable software for businesses that need infrastructure they can rely on. Cloud and local hosting, application development, and web development." />
+<meta name="theme-color" content="#F5F1E8" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<script>document.documentElement.classList.add('js');</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230E1116'/%3E%3Cpath d='M9 21c1.4 1.6 3.6 2.4 6 2.4 3.4 0 5.4-1.5 5.4-3.7 0-2-1.3-3-4.8-3.8l-1.4-.3c-3.7-.9-5.7-2.6-5.7-5.4 0-3 2.6-5 6.5-5 2.4 0 4.4.8 5.8 2.3l-1.7 1.8c-1.1-1.2-2.5-1.7-4.2-1.7-2.2 0-3.7 1-3.7 2.5 0 1.5 1.2 2.4 4.3 3.1l1.4.3c4 .9 6.2 2.6 6.2 5.7 0 3.4-2.9 5.6-7.4 5.6-2.9 0-5.4-1-7.1-2.8l1.4-1z' fill='%23F5F1E8'/%3E%3C/svg%3E" />
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header" data-reveal>
+  <a href="#top" class="brand" aria-label="SAZICOR home">
+    <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+      <rect x="0.5" y="0.5" width="39" height="39" rx="8" fill="none" stroke="currentColor" stroke-width="1"/>
+      <path d="M11 27c1.8 2 4.6 3 7.6 3 4.3 0 6.8-1.9 6.8-4.7 0-2.5-1.6-3.8-6.1-4.8l-1.8-.4c-4.7-1.1-7.2-3.3-7.2-6.8C10.3 8.5 13.6 6 18.5 6c3 0 5.5 1 7.3 2.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </svg>
+    <span class="brand-word">SAZICOR</span>
+  </a>
+
+  <nav class="nav" aria-label="Primary">
+    <a href="#services">Services</a>
+    <a href="#approach">Approach</a>
+    <a href="#work">Work</a>
+    <a href="#stack">Stack</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <a href="#contact" class="btn btn-ghost nav-cta">Start a project<span aria-hidden="true">→</span></a>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- ───────── HERO ───────── -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy" data-reveal>
+        <div class="eyebrow">
+          <span class="dot"></span>
+          <span>Accepting engagements · Q3 — Q4</span>
+        </div>
+        <h1 class="display">
+          Software that runs your business,
+          <em>built to last.</em>
+        </h1>
+        <p class="lede">
+          SAZICOR is a small engineering studio that designs, develops, and hosts the systems your business depends on. We work quietly, write durable code, and stay on for the long arc — not just the launch.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Start a conversation<span aria-hidden="true">→</span></a>
+          <a href="#services" class="btn btn-link">See what we do</a>
+        </div>
+
+        <dl class="hero-stats">
+          <div>
+            <dt>Uptime, 12-month rolling</dt>
+            <dd>99.98<span class="sub">%</span></dd>
+          </div>
+          <div>
+            <dt>Production systems live</dt>
+            <dd>40<span class="sub">+</span></dd>
+          </div>
+          <div>
+            <dt>Average client tenure</dt>
+            <dd>5.2<span class="sub">yrs</span></dd>
+          </div>
+        </dl>
+      </div>
+
+      <aside class="hero-visual" aria-hidden="true">
+        <div class="stack-card stack-card--web">
+          <div class="card-head">
+            <span class="card-tag">web</span>
+            <span class="card-dots"><i></i><i></i><i></i></span>
+          </div>
+          <div class="card-body">
+            <div class="line w-80"></div>
+            <div class="line w-60"></div>
+            <div class="line w-45"></div>
+            <div class="card-grid">
+              <div></div><div></div><div></div>
+              <div></div><div></div><div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-card stack-card--app">
+          <div class="card-head">
+            <span class="card-tag">application</span>
+            <span class="card-status"><span class="pulse"></span>healthy</span>
+          </div>
+          <div class="card-body">
+            <div class="bars">
+              <i style="--h:60%"></i><i style="--h:80%"></i><i style="--h:45%"></i>
+              <i style="--h:90%"></i><i style="--h:70%"></i><i style="--h:55%"></i>
+              <i style="--h:85%"></i>
+            </div>
+            <div class="legend">
+              <span>↑ 24%</span>
+              <span>p95 142ms</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-card stack-card--cloud">
+          <div class="card-head">
+            <span class="card-tag">infrastructure</span>
+            <span class="card-region">eu-west · us-east</span>
+          </div>
+          <div class="card-body">
+            <svg viewBox="0 0 220 80" class="topo">
+              <defs>
+                <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+                  <circle cx="1" cy="1" r="1" fill="rgba(14,17,22,0.12)"/>
+                </pattern>
+              </defs>
+              <rect width="220" height="80" fill="url(#dots)"/>
+              <path d="M20 60 L70 30 L130 50 L180 20" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+              <circle cx="20" cy="60" r="3.5" fill="currentColor"/>
+              <circle cx="70" cy="30" r="3.5" fill="currentColor"/>
+              <circle cx="130" cy="50" r="3.5" fill="currentColor"/>
+              <circle cx="180" cy="20" r="5" fill="var(--accent)"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="orb"></div>
+      </aside>
+    </div>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Trusted by operators in</span>
+        <em>logistics</em><span>·</span>
+        <em>fintech</em><span>·</span>
+        <em>health</em><span>·</span>
+        <em>education</em><span>·</span>
+        <em>manufacturing</em><span>·</span>
+        <em>SaaS</em><span>·</span>
+        <em>e-commerce</em><span>·</span>
+        <span>Trusted by operators in</span>
+        <em>logistics</em><span>·</span>
+        <em>fintech</em><span>·</span>
+        <em>health</em><span>·</span>
+        <em>education</em><span>·</span>
+        <em>manufacturing</em><span>·</span>
+        <em>SaaS</em><span>·</span>
+        <em>e-commerce</em><span>·</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── PHILOSOPHY ───────── -->
+  <section class="philosophy">
+    <div class="container">
+      <div class="section-label" data-reveal>
+        <span class="num">§ 01</span>
+        <span class="label">Philosophy</span>
+      </div>
+      <p class="pullquote display" data-reveal>
+        We treat software the way good carpenters treat wood &mdash; with respect for the grain, an eye on the joinery, and the assumption that <em>someone</em> will still be using it in ten years.
+      </p>
+      <div class="philosophy-grid">
+        <div data-reveal>
+          <h3>Engineering before opinion.</h3>
+          <p>We choose boring, proven tools where we can and reach for new ones only when they unlock something real. Your stack should be defensible at 3&nbsp;a.m., not just on a roadmap slide.</p>
+        </div>
+        <div data-reveal>
+          <h3>Operators, not vendors.</h3>
+          <p>We don&rsquo;t hand over a folder and disappear. The team that designs your system is the same one that hosts, monitors, and evolves it for as long as you want us to.</p>
+        </div>
+        <div data-reveal>
+          <h3>Small &amp; deliberate.</h3>
+          <p>We stay small on purpose. Fewer hand-offs, faster decisions, and the senior engineer you spoke to in the first call is the one shipping the code.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── SERVICES ───────── -->
+  <section id="services" class="services">
+    <div class="container">
+      <header class="section-head">
+        <div class="section-label" data-reveal>
+          <span class="num">§ 02</span>
+          <span class="label">Services</span>
+        </div>
+        <h2 class="display section-title" data-reveal>
+          Three practices, <em>one team.</em>
+        </h2>
+        <p class="section-sub" data-reveal>
+          Most of our engagements braid the three together. A web product needs an application behind it; an application needs infrastructure underneath it. We do all three, so the seams disappear.
+        </p>
+      </header>
+
+      <div class="service-list">
+
+        <article class="service" data-reveal>
+          <div class="service-side">
+            <span class="service-num">01</span>
+            <div class="service-art">
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <defs>
+                  <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#C0492D"/>
+                    <stop offset="1" stop-color="#E07A5F"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="100" cy="100" r="74" fill="none" stroke="#0E1116" stroke-width="1" stroke-dasharray="2 4" opacity=".5"/>
+                <g class="float-a">
+                  <rect x="58" y="58" width="84" height="60" rx="6" fill="#FBFAF6" stroke="#0E1116" stroke-width="1.2"/>
+                  <rect x="66" y="68" width="40" height="4" rx="2" fill="#0E1116"/>
+                  <rect x="66" y="78" width="60" height="3" rx="1.5" fill="#0E1116" opacity=".35"/>
+                  <rect x="66" y="86" width="50" height="3" rx="1.5" fill="#0E1116" opacity=".35"/>
+                  <rect x="66" y="100" width="20" height="10" rx="2" fill="url(#g1)"/>
+                </g>
+                <g class="float-b">
+                  <rect x="78" y="86" width="84" height="60" rx="6" fill="#FBFAF6" stroke="#0E1116" stroke-width="1.2"/>
+                  <circle cx="92" cy="100" r="6" fill="url(#g1)"/>
+                  <rect x="104" y="97" width="48" height="3" rx="1.5" fill="#0E1116"/>
+                  <rect x="104" y="104" width="36" height="3" rx="1.5" fill="#0E1116" opacity=".35"/>
+                  <rect x="86" y="120" width="68" height="18" rx="3" fill="#0E1116" opacity=".07"/>
+                </g>
+              </svg>
+            </div>
+          </div>
+          <div class="service-body">
+            <h3 class="display service-title">Web Development</h3>
+            <p class="service-deck">
+              Marketing sites, dashboards, customer portals, and storefronts &mdash; built to be fast, accessible, and easy to evolve. We write CSS that you could read on a Friday, and ship pages that score green on every meaningful metric.
+            </p>
+            <ul class="service-tags">
+              <li>Next.js · Astro · SvelteKit</li>
+              <li>Headless CMS</li>
+              <li>Design systems</li>
+              <li>Accessibility (WCAG 2.2 AA)</li>
+              <li>Core Web Vitals</li>
+              <li>Edge rendering</li>
+            </ul>
+            <a class="btn btn-link" href="#contact">Brief us on a build<span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="service service--alt" data-reveal>
+          <div class="service-side">
+            <span class="service-num">02</span>
+            <div class="service-art">
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <g>
+                  <rect x="30" y="40" width="140" height="120" rx="8" fill="#FBFAF6" stroke="#0E1116" stroke-width="1.2"/>
+                  <rect x="30" y="40" width="140" height="22" rx="8" fill="#0E1116"/>
+                  <circle cx="42" cy="51" r="3" fill="#C0492D"/>
+                  <circle cx="52" cy="51" r="3" fill="#F2D4C5"/>
+                  <circle cx="62" cy="51" r="3" fill="#FBFAF6" opacity=".4"/>
+                  <rect x="44" y="78" width="46" height="68" rx="4" fill="#F5F1E8"/>
+                  <rect x="50" y="86" width="34" height="3" rx="1.5" fill="#0E1116"/>
+                  <rect x="50" y="94" width="22" height="3" rx="1.5" fill="#0E1116" opacity=".4"/>
+                  <rect x="50" y="108" width="30" height="20" rx="3" fill="#C0492D"/>
+                  <rect x="100" y="78" width="58" height="32" rx="4" fill="#F5F1E8"/>
+                  <path d="M108 100 L120 90 L132 96 L144 86" stroke="#0E1116" stroke-width="1.4" fill="none"/>
+                  <circle cx="108" cy="100" r="2.5" fill="#0E1116"/>
+                  <circle cx="120" cy="90" r="2.5" fill="#0E1116"/>
+                  <circle cx="132" cy="96" r="2.5" fill="#0E1116"/>
+                  <circle cx="144" cy="86" r="2.5" fill="#C0492D"/>
+                  <rect x="100" y="118" width="58" height="28" rx="4" fill="#0E1116"/>
+                  <rect x="106" y="126" width="18" height="3" rx="1.5" fill="#F5F1E8"/>
+                  <rect x="106" y="134" width="40" height="3" rx="1.5" fill="#F5F1E8" opacity=".5"/>
+                </g>
+              </svg>
+            </div>
+          </div>
+          <div class="service-body">
+            <h3 class="display service-title">Application Development</h3>
+            <p class="service-deck">
+              Custom software engineered for the way your operation actually works &mdash; internal tools, customer platforms, integrations with the systems you already run. We design for the next ten years of change, not just the next quarter.
+            </p>
+            <ul class="service-tags">
+              <li>TypeScript · Python · Go</li>
+              <li>Event-driven architecture</li>
+              <li>Postgres · Redis · Kafka</li>
+              <li>API &amp; integration layers</li>
+              <li>Mobile (React Native · Swift)</li>
+              <li>Observability built in</li>
+            </ul>
+            <a class="btn btn-link" href="#contact">Talk to an engineer<span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="service" data-reveal>
+          <div class="service-side">
+            <span class="service-num">03</span>
+            <div class="service-art">
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <g>
+                  <path d="M60 70 Q40 70 40 90 Q24 92 24 108 Q24 126 44 126 H92" fill="#FBFAF6" stroke="#0E1116" stroke-width="1.2"/>
+                  <rect x="100" y="58" width="76" height="22" rx="4" fill="#0E1116"/>
+                  <rect x="106" y="65" width="6" height="8" rx="1" fill="#C0492D"/>
+                  <rect x="116" y="65" width="6" height="8" rx="1" fill="#F2D4C5"/>
+                  <rect x="126" y="65" width="6" height="8" rx="1" fill="#F2D4C5"/>
+                  <rect x="100" y="86" width="76" height="22" rx="4" fill="#FBFAF6" stroke="#0E1116" stroke-width="1.2"/>
+                  <rect x="106" y="93" width="6" height="8" rx="1" fill="#0E1116"/>
+                  <rect x="116" y="93" width="6" height="8" rx="1" fill="#0E1116"/>
+                  <rect x="126" y="93" width="6" height="8" rx="1" fill="#0E1116" opacity=".4"/>
+                  <rect x="100" y="114" width="76" height="22" rx="4" fill="#FBFAF6" stroke="#0E1116" stroke-width="1.2"/>
+                  <rect x="106" y="121" width="6" height="8" rx="1" fill="#0E1116"/>
+                  <rect x="116" y="121" width="6" height="8" rx="1" fill="#0E1116" opacity=".4"/>
+                  <rect x="126" y="121" width="6" height="8" rx="1" fill="#0E1116" opacity=".4"/>
+                  <path d="M48 150 Q100 170 152 150" stroke="#C0492D" stroke-width="1.6" fill="none" stroke-dasharray="3 4"/>
+                  <circle cx="48" cy="150" r="3" fill="#C0492D"/>
+                  <circle cx="152" cy="150" r="3" fill="#C0492D"/>
+                </g>
+              </svg>
+            </div>
+          </div>
+          <div class="service-body">
+            <h3 class="display service-title">Cloud &amp; Local Hosting</h3>
+            <p class="service-deck">
+              Resilient infrastructure on the cloud or inside your four walls. We design, deploy, and operate environments that stay up, scale gracefully, and respect your data residency. We don&rsquo;t resell &mdash; we run.
+            </p>
+            <ul class="service-tags">
+              <li>AWS · GCP · Azure</li>
+              <li>On-premise &amp; hybrid</li>
+              <li>Kubernetes · Terraform</li>
+              <li>24/7 monitoring &amp; incident response</li>
+              <li>Backups &amp; disaster recovery</li>
+              <li>SOC 2-aligned practices</li>
+            </ul>
+            <a class="btn btn-link" href="#contact">Discuss your environment<span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── APPROACH ───────── -->
+  <section id="approach" class="approach">
+    <div class="container">
+      <header class="section-head">
+        <div class="section-label" data-reveal>
+          <span class="num">§ 03</span>
+          <span class="label">How we work</span>
+        </div>
+        <h2 class="display section-title" data-reveal>
+          A process that survives <em>contact with reality.</em>
+        </h2>
+        <p class="section-sub" data-reveal>
+          Every project is different, but the shape of a good one is consistent. We move in four phases, with a check-in at every fold so nothing gets built in a vacuum.
+        </p>
+      </header>
+
+      <ol class="phases">
+        <li data-reveal>
+          <span class="phase-num">01</span>
+          <h3>Discover</h3>
+          <p>We sit with your team, read the code, and watch how the work actually happens. The deliverable is a short, honest brief &mdash; problems, constraints, opportunities, and what we&rsquo;d build first.</p>
+          <span class="phase-meta">1&ndash;2 weeks</span>
+        </li>
+        <li data-reveal>
+          <span class="phase-num">02</span>
+          <h3>Design</h3>
+          <p>Architecture before pixels. We map data flow, choose the stack, and prototype the thorny bits early. You see the system on paper before we write a line of production code.</p>
+          <span class="phase-meta">2&ndash;3 weeks</span>
+        </li>
+        <li data-reveal>
+          <span class="phase-num">03</span>
+          <h3>Build</h3>
+          <p>Iterative delivery in two-week loops. Weekly demos, a shared backlog, and a live preview from day one. Boring on purpose, because boring ships.</p>
+          <span class="phase-meta">8&ndash;20 weeks</span>
+        </li>
+        <li data-reveal>
+          <span class="phase-num">04</span>
+          <h3>Operate</h3>
+          <p>We host it, monitor it, and evolve it. Quarterly reviews, an on-call rotation you can call your own, and a long-term plan for what the system becomes next.</p>
+          <span class="phase-meta">Ongoing</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ───────── WORK / CASE NOTES ───────── -->
+  <section id="work" class="work">
+    <div class="container">
+      <header class="section-head">
+        <div class="section-label" data-reveal>
+          <span class="num">§ 04</span>
+          <span class="label">Selected work</span>
+        </div>
+        <h2 class="display section-title" data-reveal>
+          A few systems we&rsquo;re <em>quietly proud of.</em>
+        </h2>
+        <p class="section-sub" data-reveal>
+          We work under NDA more often than not, so what follows is anonymised. Happy to walk you through the full story on a call.
+        </p>
+      </header>
+
+      <div class="case-grid">
+
+        <article class="case" data-reveal>
+          <div class="case-tag">Logistics platform</div>
+          <h3 class="display case-title">Routing engine for a mid-sized freight operator.</h3>
+          <p>Replaced a tangle of spreadsheets and a legacy desktop tool with a single dispatch platform. Drivers, planners, and customers now see the same map. Average planning time fell from 90 minutes to under 10.</p>
+          <dl class="case-stats">
+            <div><dt>Planning time</dt><dd>&minus; 88%</dd></div>
+            <div><dt>On-time deliveries</dt><dd>+ 14 pts</dd></div>
+            <div><dt>Stack</dt><dd>Go · Postgres · React</dd></div>
+          </dl>
+        </article>
+
+        <article class="case" data-reveal>
+          <div class="case-tag">Healthcare SaaS</div>
+          <h3 class="display case-title">Patient portal hosted on customer-owned infrastructure.</h3>
+          <p>A clinical group with strict data-residency rules needed a modern patient experience without the cloud. We designed a portable Kubernetes deployment that runs in their on-premise data centre with the developer experience of a SaaS.</p>
+          <dl class="case-stats">
+            <div><dt>Deployment</dt><dd>On-prem · air-gapped</dd></div>
+            <div><dt>Uptime, year one</dt><dd>99.99%</dd></div>
+            <div><dt>Stack</dt><dd>TypeScript · Postgres · K8s</dd></div>
+          </dl>
+        </article>
+
+        <article class="case" data-reveal>
+          <div class="case-tag">Fintech</div>
+          <h3 class="display case-title">Compliance and reporting backbone for a lender.</h3>
+          <p>An event-driven core that ingests transactions from four upstream systems and produces regulator-ready reports on demand. Reconciliation that used to take three days now takes a coffee.</p>
+          <dl class="case-stats">
+            <div><dt>Reporting cycle</dt><dd>3 days → 6 mins</dd></div>
+            <div><dt>Events / day</dt><dd>2.1M</dd></div>
+            <div><dt>Stack</dt><dd>Python · Kafka · ClickHouse</dd></div>
+          </dl>
+        </article>
+
+        <article class="case" data-reveal>
+          <div class="case-tag">E-commerce</div>
+          <h3 class="display case-title">A storefront that loads in under a second on a phone in a tunnel.</h3>
+          <p>Rebuilt a creaking Magento site as a headless commerce experience on the edge. Conversion lifted, support tickets fell, and the marketing team can now ship a campaign without filing a ticket.</p>
+          <dl class="case-stats">
+            <div><dt>LCP, mobile p75</dt><dd>0.9s</dd></div>
+            <div><dt>Conversion</dt><dd>+ 22%</dd></div>
+            <div><dt>Stack</dt><dd>Next.js · Shopify · Edge</dd></div>
+          </dl>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── STACK ───────── -->
+  <section id="stack" class="stack">
+    <div class="container">
+      <header class="section-head">
+        <div class="section-label" data-reveal>
+          <span class="num">§ 05</span>
+          <span class="label">Stack</span>
+        </div>
+        <h2 class="display section-title" data-reveal>
+          The tools, <em>and when we reach for them.</em>
+        </h2>
+        <p class="section-sub" data-reveal>
+          We&rsquo;re not religious about any of these. We pick the smallest stack that solves the problem and the boring one that&rsquo;ll still be supported in 2035.
+        </p>
+      </header>
+
+      <div class="stack-cols">
+        <div data-reveal>
+          <h4>Languages</h4>
+          <ul><li>TypeScript</li><li>Python</li><li>Go</li><li>Rust (carefully)</li><li>SQL</li></ul>
+        </div>
+        <div data-reveal>
+          <h4>Front-end</h4>
+          <ul><li>Next.js</li><li>Astro</li><li>SvelteKit</li><li>React Native</li><li>Tailwind, when it fits</li></ul>
+        </div>
+        <div data-reveal>
+          <h4>Back-end</h4>
+          <ul><li>Node · Fastify</li><li>FastAPI</li><li>Go services</li><li>tRPC · GraphQL · REST</li><li>Event streams</li></ul>
+        </div>
+        <div data-reveal>
+          <h4>Data</h4>
+          <ul><li>Postgres (almost always)</li><li>Redis</li><li>ClickHouse</li><li>Kafka · NATS</li><li>S3-compatible object storage</li></ul>
+        </div>
+        <div data-reveal>
+          <h4>Infrastructure</h4>
+          <ul><li>AWS · GCP · Azure</li><li>Kubernetes · Nomad</li><li>Terraform · Pulumi</li><li>On-prem &amp; hybrid</li><li>Edge runtimes</li></ul>
+        </div>
+        <div data-reveal>
+          <h4>Operations</h4>
+          <ul><li>Grafana · Prometheus</li><li>OpenTelemetry</li><li>Sentry</li><li>GitHub Actions</li><li>PagerDuty on-call</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── TESTIMONIAL ───────── -->
+  <section class="testimonial">
+    <div class="container">
+      <figure data-reveal>
+        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+        <blockquote class="display">
+          SAZICOR didn&rsquo;t just deliver a system &mdash; they delivered a team I trust on call at 3&nbsp;a.m. The platform has run for four years and still feels new.
+        </blockquote>
+        <figcaption>
+          <span class="cite-name">Operations Director</span>
+          <span class="cite-meta">European logistics group · 600 vehicles</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ───────── CTA ───────── -->
+  <section id="contact" class="cta">
+    <div class="container cta-inner">
+      <div class="cta-copy" data-reveal>
+        <div class="section-label">
+          <span class="num">§ 06</span>
+          <span class="label">Start a conversation</span>
+        </div>
+        <h2 class="display">
+          Tell us what you&rsquo;re <em>trying to build.</em>
+        </h2>
+        <p>
+          We reply to every enquiry within one working day, usually with questions before answers. The first call is a conversation, not a pitch.
+        </p>
+        <ul class="cta-channels">
+          <li>
+            <span class="ch-label">Email</span>
+            <a href="mailto:hello@sazicor.com">hello@sazicor.com</a>
+          </li>
+          <li>
+            <span class="ch-label">Studio</span>
+            <span>By appointment</span>
+          </li>
+          <li>
+            <span class="ch-label">Hours</span>
+            <span>Mon&ndash;Fri · 09:00&ndash;18:00 CET</span>
+          </li>
+        </ul>
+      </div>
+
+      <form class="cta-form" data-reveal onsubmit="return window.__sazSubmit(event)">
+        <label>
+          <span>Your name</span>
+          <input type="text" name="name" required autocomplete="name" />
+        </label>
+        <label>
+          <span>Work email</span>
+          <input type="email" name="email" required autocomplete="email" />
+        </label>
+        <label>
+          <span>Company</span>
+          <input type="text" name="company" autocomplete="organization" />
+        </label>
+        <label class="full">
+          <span>What are you thinking about?</span>
+          <textarea name="message" rows="4" required placeholder="A few sentences is plenty — we&rsquo;ll come back with questions."></textarea>
+        </label>
+        <fieldset class="full chips">
+          <legend>It&rsquo;s mostly about&hellip;</legend>
+          <label><input type="checkbox" name="topic" value="web" /> <span>Web</span></label>
+          <label><input type="checkbox" name="topic" value="app" /> <span>Application</span></label>
+          <label><input type="checkbox" name="topic" value="hosting" /> <span>Hosting / infra</span></label>
+          <label><input type="checkbox" name="topic" value="other" /> <span>Not sure yet</span></label>
+        </fieldset>
+        <button class="btn btn-primary full" type="submit">Send it over<span aria-hidden="true">→</span></button>
+        <p class="form-note">We&rsquo;ll only use your details to reply to this enquiry.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#top" class="brand brand--footer">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="0.5" y="0.5" width="39" height="39" rx="8" fill="none" stroke="currentColor" stroke-width="1"/>
+          <path d="M11 27c1.8 2 4.6 3 7.6 3 4.3 0 6.8-1.9 6.8-4.7 0-2.5-1.6-3.8-6.1-4.8l-1.8-.4c-4.7-1.1-7.2-3.3-7.2-6.8C10.3 8.5 13.6 6 18.5 6c3 0 5.5 1 7.3 2.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-word">SAZICOR</span>
+      </a>
+      <p>Software, infrastructure, and the elegant in-between.</p>
+    </div>
+    <div>
+      <h5>Studio</h5>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#work">Selected work</a></li>
+        <li><a href="#stack">Stack</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="mailto:hello@sazicor.com">hello@sazicor.com</a></li>
+        <li><a href="#contact">Start a project</a></li>
+        <li><span>By appointment only</span></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Trust</h5>
+      <ul>
+        <li><a href="#">Status page</a></li>
+        <li><a href="#">Security</a></li>
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Terms</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> SAZICOR. All rights reserved.</span>
+    <span class="footer-tag"><span class="pulse"></span>All systems normal</span>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
